@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fairchem-core
-  version: 2.23.0
+  version: "2.27.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/fairchem_core-${{ version }}.tar.gz
-  sha256: 5b7a95b7f90b952f96a45ff32e709b5221ef2651b8c2d796fef59954752b8650
+  sha256: 31b8cb4e97beabcd68db2d51e229c3ce496dd3a03724155abb39a40bf852e619
   patches:
     - readme.patch
 
